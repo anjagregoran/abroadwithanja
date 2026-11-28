@@ -1022,7 +1022,18 @@ body.en .rp[data-i="0"] .rgrid{grid-template-columns:minmax(0,460px)!important;j
 .v3b .quote::after{background:linear-gradient(180deg,rgba(37,69,81,.38),rgba(37,69,81,.62))!important}
 .v3b .quote{padding:150px 0!important}
 @media(max-width:700px){.v3b .quote{padding:96px 0!important}.v3b .quote .bg{background-position:58% 30%!important}}
-@media(min-width:901px){.v3b .quote{padding:0!important;min-height:600px;display:flex;align-items:center}.v3b .quote .bg{background-position:center 30%!important}.v3b .quote .w{max-width:none!important;width:100%;margin:0!important;padding:0 0 0 6%!important;text-align:left!important}.v3b .quote q{display:block;max-width:400px;font-size:clamp(24px,2.3vw,32px)!important}.v3b .quote span{text-align:left}.v3b .quote::after{background:linear-gradient(90deg,rgba(60,48,40,.72) 0%,rgba(60,48,40,.42) 32%,rgba(60,48,40,.06) 56%,rgba(60,48,40,0) 100%)!important}}
+@media(min-width:901px){.v3b .quote{padding:0!important;min-height:600px;display:flex;align-items:center}.v3b .quote .bg{background-position:center 30%!important}
+/* The quote photo drifts and breathes very slowly, about 38 seconds a pass,
+   so the band feels alive without anyone noticing it move. Anyone who asks
+   their system for less motion simply gets the still photo. */
+@media(prefers-reduced-motion:no-preference){
+  .quote .bg{background-attachment:scroll!important;will-change:transform;
+    animation:qdrift 38s ease-in-out infinite alternate}
+}
+@keyframes qdrift{
+  from{transform:scale(1.04) translate3d(0,0,0)}
+  to{transform:scale(1.13) translate3d(-1.8%,-1.4%,0)}
+}.v3b .quote .w{max-width:none!important;width:100%;margin:0!important;padding:0 0 0 6%!important;text-align:left!important}.v3b .quote q{display:block;max-width:400px;font-size:clamp(24px,2.3vw,32px)!important}.v3b .quote span{text-align:left}.v3b .quote::after{background:linear-gradient(90deg,rgba(60,48,40,.72) 0%,rgba(60,48,40,.42) 32%,rgba(60,48,40,.06) 56%,rgba(60,48,40,0) 100%)!important}}
 @media(max-width:900px){.v3b .quote{padding:330px 0 44px!important}.v3b .quote .bg{background-position:57% 0!important;background-size:auto 118%!important}.v3b .quote::after{background:linear-gradient(180deg,rgba(60,48,40,0) 30%,rgba(60,48,40,.8) 78%)!important}}
 @media(min-width:901px){.v3b .quote q{margin:0!important;text-align:left!important}.v3b .quote span{margin-left:0!important}}
 nav.nv{position:relative!important;top:auto!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:0!important;background:#254551!important}
