@@ -99,12 +99,50 @@ body{margin:0;background:#DCD5D0;color:#231B1C;font-family:'Instrument Sans',san
  .d5-g{grid-template-columns:1fr;gap:30px}
  .d1,.d2,.d3,.d4,.d5{padding:60px 0 64px}
 }
+
+/* ---------- 6 and 7: the dark band from 1, cards that slide from 3 ---------- */
+.dk{background:#231B1C;color:#F4EFE7;padding:96px 0 100px;overflow:hidden}
+.dk .kk{color:var(--apricot)}
+.dk .hh{color:#FFF6EE;margin-bottom:18px}
+.dk-bar{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 40px}
+.dk-bar span{font-size:10.5px;letter-spacing:2.6px;text-transform:uppercase;color:rgba(255,213,184,.62)}
+.dk-ar{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,213,184,.38);background:none;
+ color:var(--apricot);cursor:pointer;display:grid;place-items:center;transition:background .25s,border-color .25s,opacity .25s}
+.dk-ar:hover{background:rgba(255,213,184,.14);border-color:var(--apricot)}
+.dk-ar:disabled{opacity:.28;cursor:default}
+.dk-ar svg{width:15px;height:15px}
+.dk-row{display:grid;grid-auto-flow:column;gap:30px;overflow-x:auto;scroll-snap-type:x mandatory;
+ scroll-behavior:smooth;padding:4px 0 30px;scrollbar-width:none}
+.dk-row::-webkit-scrollbar{display:none}
+.dk-c{scroll-snap-align:center;border-top:1px solid rgba(255,213,184,.26);padding-top:22px;display:flex;flex-direction:column}
+.dk-n{font-family:'Bodoni Moda',serif;font-size:46px;line-height:1;color:var(--apricot)}
+.dk-c h3{margin:14px 0 10px;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;font-weight:600;color:#FFF6EE}
+.dk-c p{margin:0;font-size:15px;line-height:1.72;color:rgba(244,239,231,.72)}
+.dk-last{max-width:1040px;margin:56px auto 0;text-align:center;border-top:1px solid rgba(255,213,184,.26);padding-top:40px}
+.dk-last p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(19px,2.1vw,26px);line-height:1.5;
+ color:var(--apricot);max-width:42ch;margin:0 auto}
+
+/* 6: always a slider, two and a half cards peek so it reads as "there is more" */
+.d6 .dk-row{grid-auto-columns:minmax(300px,38%);padding-left:max(32px,calc((100vw - 1180px)/2));
+ padding-right:max(32px,calc((100vw - 1180px)/2))}
+
+/* 7: all four fit on a wide screen, it only turns into a slider on a phone */
+.d7 .dk-row{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);gap:56px 44px;overflow:visible;
+ max-width:1120px;margin:0 auto;padding:0 32px}
+.d7 .dk-bar{display:none}
+@media(max-width:900px){
+ .d7 .dk-row{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(272px,82%);
+  gap:24px;overflow-x:auto;padding:4px 22px 26px}
+ .d7 .dk-bar{display:flex}
+ .dk,.d6,.d7{padding:60px 0 64px}
+ .d6 .dk-row{grid-auto-columns:minmax(262px,84%);padding-left:22px;padding-right:22px}
+}
 </style></head><body>
 
 <div class="pg">
   <h1>Pet novih stilova za benefite</h1>
   <p>Isti tvoj tekst, ni rijec nije dirana. Mijenja se samo kako je slozen na stranici.
-  Cetvrti i treci drze stranicu najkracom. Reci mi samo broj.</p>
+  Sest i sedam su spoj prve i trece, boja i brojevi odande, povlacenje odavde. Reci mi samo broj.</p>
 </div>
 
 <div class="num"><b>1</b><span>Tamna traka</span><i>gotovo crna pozadina, veliki brojevi, zatvara se tvojim zadnjim odlomkom u kurzivu</i></div>
@@ -118,7 +156,33 @@ body{margin:0;background:#DCD5D0;color:#231B1C;font-family:'Instrument Sans',san
 <div class="num"><b>5</b><span>Izjava prvo</span><i>zadnji odlomak ide na vrh kao izjava, benefiti su cetiri uska stupca</i></div>
 <section class="d5"><div class="wrap"><div class="d5-top"><div class="bar"></div><div><div class="kk">Što razmjena donosi</div><p>Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p></div></div><div class="d5-g"><div class="d5-i"><h3>Drugačija škola</h3><p class="lead">Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika.</p><p class="rest">Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div><div class="d5-i"><h3>Kultura iznutra</h3><p class="lead">Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra.</p><p class="rest">Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div><div class="d5-i"><h3>Novi pogled na vlastiti život</h3><p class="lead">A upravo je u tome najveća vrijednost razmjene.</p><p class="rest">Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div><div class="d5-i"><h3>U pravim godinama</h3><p class="lead">Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka.</p><p class="rest">U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div></div></div></section>
 
+<div class="num"><b>6</b><span>Tamna, kartice se povlace</span><i>boja i brojevi iz prve, povlacenje iz trece, uvijek se povlaci</i></div>
+<section class="dk d6"><div class="wrap"><div class="kk">Što razmjena donosi</div><h2 class="hh">Više od jedne školske godine</h2></div><div class="dk-bar"><button class="dk-ar" data-dir="-1" type="button" aria-label="Prethodno"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><span>povuci u stranu</span><button class="dk-ar" data-dir="1" type="button" aria-label="Sljedeće"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div><div class="dk-row"><div class="dk-c"><span class="dk-n">01</span><h3>Drugačija škola</h3><p>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika. Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div><div class="dk-c"><span class="dk-n">02</span><h3>Kultura iznutra</h3><p>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div><div class="dk-c"><span class="dk-n">03</span><h3>Novi pogled na vlastiti život</h3><p>A upravo je u tome najveća vrijednost razmjene. Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div><div class="dk-c"><span class="dk-n">04</span><h3>U pravim godinama</h3><p>Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka. U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div></div><div class="wrap"><div class="dk-last"><p>Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p></div></div></section>
+<div class="num"><b>7</b><span>Tamna, sve cetiri stanu</span><i>isto, ali na racunalu se vide sve cetiri odjednom, povlaci se samo na mobitelu</i></div>
+<section class="dk d7"><div class="wrap"><div class="kk">Što razmjena donosi</div><h2 class="hh">Više od jedne školske godine</h2></div><div class="dk-bar"><button class="dk-ar" data-dir="-1" type="button" aria-label="Prethodno"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><span>povuci u stranu</span><button class="dk-ar" data-dir="1" type="button" aria-label="Sljedeće"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div><div class="dk-row"><div class="dk-c"><span class="dk-n">01</span><h3>Drugačija škola</h3><p>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika. Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div><div class="dk-c"><span class="dk-n">02</span><h3>Kultura iznutra</h3><p>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div><div class="dk-c"><span class="dk-n">03</span><h3>Novi pogled na vlastiti život</h3><p>A upravo je u tome najveća vrijednost razmjene. Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div><div class="dk-c"><span class="dk-n">04</span><h3>U pravim godinama</h3><p>Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka. U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div></div><div class="wrap"><div class="dk-last"><p>Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p></div></div></section>
 <div style="height:80px"></div>
+<script>
+/* The arrows move the strip by one card, and grey out at the ends so nobody
+   clicks into nothing. Dragging and trackpad scrolling still work as normal. */
+document.addEventListener('click',function(e){
+  var b=e.target.closest('.dk-ar'); if(!b)return;
+  var row=b.closest('section').querySelector('.dk-row');
+  var card=row.firstElementChild;
+  var step=card.getBoundingClientRect().width+30;
+  row.scrollBy({left:step*(+b.dataset.dir),behavior:'smooth'});
+});
+document.querySelectorAll('.dk-row').forEach(function(row){
+  function sync(){
+    var s=row.closest('section');
+    var pv=s.querySelector('.dk-ar[data-dir="-1"]'), nx=s.querySelector('.dk-ar[data-dir="1"]');
+    if(!pv)return;
+    pv.disabled=row.scrollLeft<6;
+    nx.disabled=row.scrollLeft>=row.scrollWidth-row.clientWidth-6;
+  }
+  row.addEventListener('scroll',sync); addEventListener('resize',sync); sync();
+});
+</script>
+
 <script>
 document.addEventListener('click',function(e){
   var b=e.target.closest('.d4-b'); if(!b)return;
