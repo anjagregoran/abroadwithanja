@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="hr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Novi stil za benefite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#DCD5D0;color:#231B1C;font-family:'Instrument Sans',sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+:root{--teal:#254551;--peach:#FFE6D6;--apricot:#FFD5B8;--cream:#F2EDE3;--paper:#FAF6EF;--ink:#231B1C;--mid:#6E6466;--line:#E6DFD2;--red:#9E1B1E}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.pg{padding:48px 24px 8px;text-align:center}
+.pg h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:32px;margin:0 0 10px}
+.pg p{color:#5C5355;font-size:13.5px;max-width:60ch;margin:0 auto}
+.num{max-width:1180px;margin:52px auto 12px;padding:0 32px;display:flex;align-items:baseline;gap:13px;flex-wrap:wrap}
+.num b{font-family:'Bodoni Moda',serif;font-size:27px;font-weight:500;color:#9E1B1E}
+.num span{font-size:14px;font-weight:600}
+.num i{font-style:normal;font-size:12.5px;color:#6E6466}
+.kk{text-align:center;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.hh{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 50px;color:var(--ink)}
+
+/* ---------- 1 dark band, four big numbers ---------- */
+.d1{background:#231B1C;color:#F4EFE7;padding:96px 0 100px}
+.d1 .kk{color:var(--apricot)}
+.d1 .hh{color:#FFF6EE;margin-bottom:62px}
+.d1-g{display:grid;grid-template-columns:1fr 1fr;gap:56px 72px;max-width:1040px;margin:0 auto}
+.d1-i h3{margin:14px 0 10px;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;font-weight:600;color:#FFF6EE}
+.d1-i p{margin:0;font-size:15px;line-height:1.72;color:rgba(244,239,231,.72)}
+.d1-n{font-family:'Bodoni Moda',serif;font-size:46px;line-height:1;color:var(--apricot);display:block}
+.d1-i{border-top:1px solid rgba(255,213,184,.26);padding-top:22px}
+.d1-last{max-width:1040px;margin:70px auto 0;text-align:center;border-top:1px solid rgba(255,213,184,.26);padding-top:40px}
+.d1-last p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(19px,2.1vw,26px);line-height:1.5;color:var(--apricot);max-width:42ch;margin:0 auto}
+
+/* ---------- 2 sticky heading, benefits scroll past ---------- */
+.d2{background:var(--paper);padding:96px 0 100px}
+.d2 .wrap{display:grid;grid-template-columns:.78fr 1.22fr;gap:76px;align-items:start}
+.d2-side{position:sticky;top:60px}
+.d2-side .kk,.d2-side .hh{text-align:left}
+.d2-side .hh{margin:0 0 20px;font-size:clamp(28px,3.2vw,42px);line-height:1.1}
+.d2-side q{display:block;font-family:'Bodoni Moda',serif;font-style:italic;font-size:17px;line-height:1.55;color:var(--mid);quotes:none;border-left:2px solid var(--apricot);padding-left:18px}
+.d2-i{display:grid;grid-template-columns:auto 1fr;gap:22px;padding:30px 0;border-bottom:1px solid var(--line)}
+.d2-i:first-child{padding-top:0}
+.d2-n{font-family:'Bodoni Moda',serif;font-size:15px;color:var(--red);letter-spacing:1px;padding-top:4px}
+.d2-i h3{margin:0 0 9px;font-family:'Bodoni Moda',serif;font-weight:500;font-size:22px;letter-spacing:0;text-transform:none;color:var(--ink)}
+.d2-i p{margin:0;font-size:15.5px;line-height:1.7;color:#4A4042}
+
+/* ---------- 3 cards that slide sideways ---------- */
+.d3{background:var(--cream);padding:92px 0 96px}
+.d3-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(276px,1fr);gap:22px;overflow-x:auto;
+ scroll-snap-type:x mandatory;padding:4px 32px 26px;max-width:1180px;margin:0 auto;
+ scrollbar-width:thin}
+.d3-c{scroll-snap-align:center;background:var(--paper);border:1px solid var(--line);border-radius:4px;
+ padding:30px 26px 32px;display:flex;flex-direction:column}
+.d3-n{font-family:'Bodoni Moda',serif;font-size:34px;line-height:1;color:var(--apricot);margin-bottom:16px}
+.d3-c h3{margin:0 0 12px;font-size:11.5px;letter-spacing:2.6px;text-transform:uppercase;font-weight:600;color:var(--red)}
+.d3-c p{margin:0;font-size:14.5px;line-height:1.7;color:#4A4042}
+.d3-hint{text-align:center;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--mid);margin:0 0 26px}
+.d3-last{max-width:46ch;margin:34px auto 0;text-align:center;font-family:'Bodoni Moda',serif;
+ font-size:clamp(18px,1.9vw,23px);line-height:1.55}
+
+/* ---------- 4 four lines that open ---------- */
+.d4{background:var(--paper);padding:96px 0 100px}
+.d4-q{max-width:40ch;margin:0 auto 54px;text-align:center;font-family:'Bodoni Moda',serif;font-style:italic;
+ font-size:clamp(20px,2.3vw,28px);line-height:1.5;color:var(--ink)}
+.d4-l{max-width:900px;margin:0 auto}
+.d4-i{border-top:1px solid var(--line)}
+.d4-i:last-child{border-bottom:1px solid var(--line)}
+.d4-b{width:100%;background:none;border:0;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;
+ gap:20px;align-items:center;padding:26px 4px;text-align:left;font:inherit;color:inherit}
+.d4-b:hover h3{color:var(--red)}
+.d4-b .n{font-family:'Bodoni Moda',serif;font-size:15px;color:var(--red);letter-spacing:1px}
+.d4-b h3{margin:0;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(19px,2.1vw,26px);transition:color .25s}
+.d4-b .pl{width:22px;height:22px;position:relative;flex:none}
+.d4-b .pl::before,.d4-b .pl::after{content:"";position:absolute;background:var(--red);transition:transform .3s}
+.d4-b .pl::before{left:0;top:10px;width:22px;height:1.5px}
+.d4-b .pl::after{left:10px;top:0;width:1.5px;height:22px}
+.d4-i.on .pl::after{transform:rotate(90deg)}
+.d4-p{overflow:hidden;max-height:0;transition:max-height .45s cubic-bezier(.22,.61,.36,1)}
+.d4-p p{margin:0 0 28px;padding-left:55px;max-width:66ch;font-size:15.5px;line-height:1.72;color:#4A4042}
+@media(max-width:700px){.d4-p p{padding-left:0}}
+
+/* ---------- 5 statement first, tight four across ---------- */
+.d5{background:var(--cream);padding:92px 0 96px}
+.d5-top{max-width:1040px;margin:0 auto 64px;display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center}
+.d5-top .bar{width:2px;align-self:stretch;background:var(--apricot)}
+.d5-top p{margin:0;font-family:'Bodoni Moda',serif;font-size:clamp(21px,2.5vw,31px);line-height:1.42;color:var(--ink)}
+.d5-top .kk{text-align:left;margin:0 0 14px}
+.d5-g{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;max-width:1120px;margin:0 auto}
+.d5-i{border-top:2px solid var(--ink);padding-top:18px}
+.d5-i h3{margin:0 0 12px;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;font-weight:600;color:var(--red)}
+.d5-i .lead{margin:0 0 10px;font-size:15.5px;line-height:1.62;color:var(--ink);font-weight:500}
+.d5-i .rest{margin:0;font-size:14px;line-height:1.72;color:#5C5355}
+
+@media(max-width:900px){
+ .d1-g{grid-template-columns:1fr;gap:38px}
+ .d2 .wrap{grid-template-columns:1fr;gap:40px}
+ .d2-side{position:static}
+ .d5-top{grid-template-columns:1fr;gap:20px}
+ .d5-top .bar{display:none}
+ .d5-g{grid-template-columns:1fr;gap:30px}
+ .d1,.d2,.d3,.d4,.d5{padding:60px 0 64px}
+}
+</style></head><body>
+
+<div class="pg">
+  <h1>Pet novih stilova za benefite</h1>
+  <p>Isti tvoj tekst, ni rijec nije dirana. Mijenja se samo kako je slozen na stranici.
+  Cetvrti i treci drze stranicu najkracom. Reci mi samo broj.</p>
+</div>
+
+<div class="num"><b>1</b><span>Tamna traka</span><i>gotovo crna pozadina, veliki brojevi, zatvara se tvojim zadnjim odlomkom u kurzivu</i></div>
+<section class="d1"><div class="wrap"><div class="kk">Što razmjena donosi</div><h2 class="hh">Više od jedne školske godine</h2><div class="d1-g"><div class="d1-i"><span class="d1-n">01</span><h3>Drugačija škola</h3><p>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika. Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div><div class="d1-i"><span class="d1-n">02</span><h3>Kultura iznutra</h3><p>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div><div class="d1-i"><span class="d1-n">03</span><h3>Novi pogled na vlastiti život</h3><p>A upravo je u tome najveća vrijednost razmjene. Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div><div class="d1-i"><span class="d1-n">04</span><h3>U pravim godinama</h3><p>Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka. U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div></div><div class="d1-last"><p>Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p></div></div></section>
+<div class="num"><b>2</b><span>Naslov koji stoji</span><i>naslov i citat ostaju na mjestu dok benefiti prolaze pokraj njih</i></div>
+<section class="d2"><div class="wrap"><div class="d2-side"><div class="kk">Što razmjena donosi</div><h2 class="hh">Više od jedne školske godine</h2><q>Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</q></div><div class="d2-list"><div class="d2-i"><span class="d2-n">01</span><div><h3>Drugačija škola</h3><p>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika. Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div></div><div class="d2-i"><span class="d2-n">02</span><div><h3>Kultura iznutra</h3><p>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div></div><div class="d2-i"><span class="d2-n">03</span><div><h3>Novi pogled na vlastiti život</h3><p>A upravo je u tome najveća vrijednost razmjene. Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div></div><div class="d2-i"><span class="d2-n">04</span><div><h3>U pravim godinama</h3><p>Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka. U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div></div></div></div></section>
+<div class="num"><b>3</b><span>Kartice na klik u stranu</span><i>cetiri kartice koje se povlace bocno, na mobitelu je ovo najkrace</i></div>
+<section class="d3"><div class="wrap"><div class="kk">Što razmjena donosi</div><h2 class="hh">Više od jedne školske godine</h2></div><p class="d3-hint">povuci u stranu &rarr;</p><div class="d3-row"><div class="d3-c"><div class="d3-n">01</div><h3>Drugačija škola</h3><p>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika. Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div><div class="d3-c"><div class="d3-n">02</div><h3>Kultura iznutra</h3><p>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div><div class="d3-c"><div class="d3-n">03</div><h3>Novi pogled na vlastiti život</h3><p>A upravo je u tome najveća vrijednost razmjene. Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div><div class="d3-c"><div class="d3-n">04</div><h3>U pravim godinama</h3><p>Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka. U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div></div><p class="d3-last">Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p></section>
+<div class="num"><b>4</b><span>Cetiri linije koje se otvaraju</span><i>vidi se samo cetiri naslova, tekst se otvara na klik, najkraca stranica</i></div>
+<section class="d4"><div class="wrap"><div class="kk">Što razmjena donosi</div><h2 class="hh">Više od jedne školske godine</h2><p class="d4-q">Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p><div class="d4-l"><div class="d4-i"><button class="d4-b" type="button"><span class="n">01</span><h3>Drugačija škola</h3><span class="pl"></span></button><div class="d4-p"><p>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika. Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div></div><div class="d4-i"><button class="d4-b" type="button"><span class="n">02</span><h3>Kultura iznutra</h3><span class="pl"></span></button><div class="d4-p"><p>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div></div><div class="d4-i"><button class="d4-b" type="button"><span class="n">03</span><h3>Novi pogled na vlastiti život</h3><span class="pl"></span></button><div class="d4-p"><p>A upravo je u tome najveća vrijednost razmjene. Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div></div><div class="d4-i"><button class="d4-b" type="button"><span class="n">04</span><h3>U pravim godinama</h3><span class="pl"></span></button><div class="d4-p"><p>Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka. U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div></div></div></div></section>
+<div class="num"><b>5</b><span>Izjava prvo</span><i>zadnji odlomak ide na vrh kao izjava, benefiti su cetiri uska stupca</i></div>
+<section class="d5"><div class="wrap"><div class="d5-top"><div class="bar"></div><div><div class="kk">Što razmjena donosi</div><p>Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p></div></div><div class="d5-g"><div class="d5-i"><h3>Drugačija škola</h3><p class="lead">Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika.</p><p class="rest">Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div><div class="d5-i"><h3>Kultura iznutra</h3><p class="lead">Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra.</p><p class="rest">Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div><div class="d5-i"><h3>Novi pogled na vlastiti život</h3><p class="lead">A upravo je u tome najveća vrijednost razmjene.</p><p class="rest">Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div><div class="d5-i"><h3>U pravim godinama</h3><p class="lead">Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka.</p><p class="rest">U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div></div></div></section>
+
+<div style="height:80px"></div>
+<script>
+document.addEventListener('click',function(e){
+  var b=e.target.closest('.d4-b'); if(!b)return;
+  var i=b.parentElement, p=i.querySelector('.d4-p');
+  var open=i.classList.contains('on');
+  i.parentElement.querySelectorAll('.d4-i.on').forEach(function(o){
+    o.classList.remove('on'); o.querySelector('.d4-p').style.maxHeight='0px';
+  });
+  if(!open){ i.classList.add('on'); p.style.maxHeight=p.scrollHeight+'px'; }
+});
+</script>
+</body></html>
