@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boja za benefite</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Anja je školsku godinu 2023./24. provela na razmjeni u SAD-u. Ovdje je njezina priča i razlog zašto danas pomaže mladima da odu na razmjenu u Ameriku.">
+<link rel="icon" href="favicon.ico?v=9" sizes="any">
+<link rel="icon" href="favicon.svg?v=9" type="image/svg+xml">
+<link rel="icon" href="favicon-64.png?v=9" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Gloock&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#254551;--peach:#FFE6D6;--apricot:#FFD5B8;--cream:#F2EDE3;--paper:#FAF6EF;--ink:#231B1C;--mid:#6E6466;--line:#E6DFD2;--red:#9E1B1E}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Instrument Sans',sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+
+/* nav */
+.nv{position:relative;z-index:5;background:var(--teal);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:20px 42px}
+.nv a{color:var(--peach);text-decoration:none;font-size:11.5px;letter-spacing:2.6px;text-transform:uppercase;font-weight:600;transition:opacity .3s}
+.nv a:hover{opacity:.7}
+.nv-l,.nv-r{display:flex;align-items:center;gap:38px;flex-wrap:wrap}
+.nv-r{justify-content:flex-end}
+.nv .nv-logo{font-family:'Gloock',serif;font-size:30px;line-height:.92;font-weight:400;text-align:center;color:var(--apricot);letter-spacing:.01em}
+@media(max-width:860px){.nv{grid-template-columns:1fr;justify-items:center;gap:12px;padding:16px 20px}.nv-l,.nv-r{gap:22px;justify-content:center}}
+
+/* story */
+.st{padding:120px 0 110px}
+.st .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:84px;align-items:center}
+.st-ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px;box-shadow:0 50px 90px -50px rgba(35,27,28,.6)}
+.st-ph img{width:100%;height:100%;object-fit:cover;object-position:46% 50%;display:block}
+.st-k{font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+.st h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(34px,4.3vw,56px);line-height:1.12;letter-spacing:.01em;margin:0 0 24px;color:var(--ink)}
+.st p{font-size:17px;color:#4A4042;margin:0 0 16px;max-width:62ch}
+.hl{color:var(--ink);font-weight:500;background:linear-gradient(transparent 60%,rgba(242,229,143,.8) 60%)}
+@media(max-width:860px){.st{padding:64px 0 70px}.st .wrap{grid-template-columns:1fr;gap:38px}.st-ph{max-width:320px;margin:0 auto;width:100%}.st h1{font-size:30px}.st p{font-size:15.5px}}
+
+/* slide in */
+.sl{opacity:0;transition:opacity 1s cubic-bezier(.22,.61,.36,1),transform 1s cubic-bezier(.22,.61,.36,1)}
+.sl-l{transform:translateX(-56px)}
+.sl-r{transform:translateX(56px)}
+.sl-u{transform:translateY(26px)}
+.sl.in{opacity:1;transform:none}
+.st-ph{transition-delay:.05s}
+.st-k{transition-delay:.15s}
+.st h1{transition-delay:.25s}
+.st p:nth-of-type(1){transition-delay:.4s}
+.st p:nth-of-type(2){transition-delay:.5s}
+.st p:nth-of-type(3){transition-delay:.6s}
+@media(prefers-reduced-motion:reduce){.sl{opacity:1;transform:none;transition:none}}
+
+/* end */
+.end{background:var(--teal);color:var(--peach);text-align:center;padding:84px 0 90px}
+.end h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(26px,3vw,40px);margin:0 0 12px}
+.end p{max-width:48ch;margin:0 auto 26px;color:rgba(255,230,214,.85)}
+.end .btn{display:inline-block;background:var(--apricot);color:var(--teal);text-decoration:none;font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:600;padding:18px 34px;border-radius:2px;transition:background .3s,color .3s}
+.end .btn:hover{background:var(--peach)}
+
+/* agencija */
+
+/* ===== What the year actually gives you. A dark band, because the page is
+   three light sections in a row and this is the part a parent should stop
+   at. On a wide screen all four benefits are visible at once; on a phone
+   they become a strip you swipe, which keeps the page short. ===== */
+.bn{background:var(--bnbg,#231B1C);color:#F4EFE7;padding:96px 0 100px;overflow:hidden}
+.bn-k{text-align:center;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--apricot);margin-bottom:12px}
+.bn-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 46px;color:#FFF6EE}
+.bn-g{display:grid;grid-template-columns:repeat(4,1fr);gap:56px 44px;max-width:1120px;margin:0 auto;padding:0 32px}
+.bn-i{border-top:1px solid rgba(255,213,184,.26);padding-top:22px;display:flex;flex-direction:column}
+.bn-n{font-family:'Bodoni Moda',serif;font-size:46px;line-height:1;color:var(--apricot)}
+.bn-i h3{margin:14px 0 10px;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;
+  font-weight:600;color:#FFF6EE;line-height:1.4}
+.bn-i p{margin:0;font-size:15px;line-height:1.72;color:rgba(244,239,231,.72)}
+.bn-last{max-width:1040px;margin:56px auto 0;text-align:center;
+  border-top:1px solid rgba(255,213,184,.26);padding-top:40px}
+.bn-last p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(19px,2.1vw,26px);
+  line-height:1.5;color:var(--apricot);max-width:42ch;margin:0 auto}
+/* The arrows only appear on a phone, where the row really is a slider. */
+.bn-bar{display:none;align-items:center;justify-content:center;gap:16px;margin:0 0 30px}
+.bn-bar span{font-size:10.5px;letter-spacing:2.6px;text-transform:uppercase;color:rgba(255,213,184,.62)}
+.bn-ar{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,213,184,.38);background:none;
+  color:var(--apricot);cursor:pointer;display:grid;place-items:center;
+  transition:background .25s,border-color .25s,opacity .25s}
+.bn-ar:hover{background:rgba(255,213,184,.14);border-color:var(--apricot)}
+.bn-ar:disabled{opacity:.28;cursor:default}
+.bn-ar svg{width:15px;height:15px}
+@media(max-width:900px){
+  .bn{padding:60px 0 66px}
+  .bn-h{margin-bottom:22px}
+  .bn-bar{display:flex}
+  .bn-g{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(262px,84%);
+    gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;
+    padding:4px 22px 26px;scrollbar-width:none}
+  .bn-g::-webkit-scrollbar{display:none}
+  .bn-i{scroll-snap-align:center}
+  .bn-last{margin-top:16px;padding:34px 22px 0}
+}
+.ag{background:var(--cream);padding:86px 0 90px}
+.ag-k{text-align:center;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.ag-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 16px;color:var(--ink)}
+.ag-l{text-align:center;max-width:620px;margin:0 auto 54px;font-size:16.5px;color:#4A4042}
+.ag-ph{max-width:330px;margin:0 auto;border-radius:18px;overflow:hidden;
+  box-shadow:0 30px 54px -44px rgba(35,27,28,.6)}
+.ag-ph img{display:block;width:100%;height:auto}
+@media(max-width:700px){.ag-ph{max-width:260px}}
+.ag-r{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;max-width:980px;margin:0 auto 54px}
+.ag-r:last-of-type{margin-bottom:0}
+.ag-r:nth-of-type(even) .ag-ph{order:2}
+.ag-ph{border-radius:22px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 34px 60px -46px rgba(35,27,28,.6)}
+.ag-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ag-n{font-size:10.5px;letter-spacing:3.4px;text-transform:uppercase;font-weight:600;color:var(--red);margin-bottom:12px}
+.ag-r h3{font-family:'Bodoni Moda',serif;font-weight:500;font-size:26px;line-height:1.18;margin:0 0 12px}
+.ag-r p{font-size:16px;color:#4A4042;margin:0}
+.co{padding:72px 0 86px}
+.co-g{display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:980px;margin:0 auto;border-top:1px solid var(--line)}
+.co-g div{padding:22px 20px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+.co-g div:last-child{border-right:0}
+.co-g b{display:block;font-size:10px;letter-spacing:2.6px;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:7px}
+.co-g span{font-size:14.5px;color:#4A4042;line-height:1.55}
+.co-n{max-width:720px;margin:26px auto 0;text-align:center;font-size:13.5px;line-height:1.7;color:var(--mid)}
+@media(max-width:860px){.ag{padding:58px 0 62px}.ag-r{grid-template-columns:1fr;gap:26px;margin-bottom:38px}.ag-r:nth-of-type(even) .ag-ph{order:0}.co{padding:48px 0 60px}.co-g{grid-template-columns:1fr}.co-g div{border-right:0}}
+
+.tm{padding:84px 0 92px}
+.tm-k{text-align:center;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.tm-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 50px;color:var(--ink)}
+.tm-g{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;max-width:1000px;margin:0 auto}
+.tm-c{margin:0}
+.tm-ph{aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:var(--cream);box-shadow:0 28px 50px -42px rgba(35,27,28,.6)}
+.tm-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.tm-c:hover .tm-ph img{transform:scale(1.04)}
+.tm-mono{display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#F2EDE3,#E8DCD4)}
+.tm-mono span{font-family:'Bodoni Moda',serif;font-size:40px;color:rgba(158,27,30,.35)}
+.tm-c figcaption{padding-top:16px}
+.tm-c b{display:block;font-family:'Bodoni Moda',serif;font-weight:500;font-size:18px;margin-bottom:4px}
+.tm-c span{font-size:13.5px;color:var(--mid);line-height:1.5}
+.tm-c:nth-child(2) .tm-ph{transition-delay:.08s}
+@media(max-width:860px){.tm{padding:52px 0 58px}.tm-g{grid-template-columns:repeat(2,1fr);gap:20px}.tm-h{margin-bottom:34px}}
+.sl.sl-u{transition-duration:.9s}
+.tm-c:nth-child(1){transition-delay:0s}
+.tm-c:nth-child(2){transition-delay:.12s}
+.tm-c:nth-child(3){transition-delay:.24s}
+.tm-c:nth-child(4){transition-delay:.36s}
+</style>
+</head>
+<body>
+
+<nav class="nv">
+  <div class="nv-l">
+    <a href="./">Naslovnica</a>
+    <a href="store.html">Trgovina &amp; vodiči</a>
+  </div>
+  <a class="nv-logo" href="./" aria-label="Abroad Club USA">Abroad Club USA</a>
+  <div class="nv-r">
+    <a href="./#programi">Programi</a>
+  </div>
+</nav>
+
+<section class="st">
+ <div class="wrap">
+  <div class="st-ph sl sl-l"><img src="img/anja-hero.jpg" alt="Anja"></div>
+  <div>
+   <div class="st-k sl sl-r">Moja priča</div>
+   <h1 class="sl sl-r">Bok! Ja sam Anja i dolazim iz Hrvatske.</h1>
+   <p class="sl sl-u">Godine 2023. otišla sam na srednjoškolsku razmjenu u SAD preko agencije BHV Education, čiji sam program sama financirala. Plan je bio provesti cijelu školsku godinu u Americi, a tada još nisam ni slutila koliko će to iskustvo utjecati na moj daljnji život.</p>
+   <p class="sl sl-u">Ono najvrjednije što mi je razmjena donijela zapravo su ljudi, <span class="hl">prijatelji za cijeli život, druga obitelj i sestra koju sam pronašla na drugom kraju svijeta.</span> Zahvaljujući njima, Amerika je postala moj drugi dom, a veze koje sam ondje stvorila ostale su važan dio mog života i nakon završetka razmjene.</p>
+   <p class="sl sl-u">Ovdje dijelim svoja iskustva, praktične savjete i sve ono što bih voljela da mi je netko rekao prije odlaska, od toga <span class="hl">kako se prijaviti na godinu razmjene</span> do toga kako je najbolje iskoristiti i učiniti <span class="hl">najboljom godinom svog života</span>.</p>
+   <p class="sl sl-u">Pišem i o tome kako život u inozemstvu stvarno izgleda, kako se odvažiti na izlazak iz zone komfora, steći samopouzdanje i otkriti što zapravo želiš od života.</p>
+   <p class="sl sl-u">Posebno me veseli što svojim iskustvom mogu pomoći drugima da ostvare želju za odlaskom u Ameriku, bilo da je riječ o srednjoškolskoj razmjeni, studiju ili programu od nekoliko tjedana. Iz vlastitog iskustva znam koliko ti odlazak u svijet u mladosti može proširiti vidike i koliko toga možeš naučiti o sebi, drugim ljudima i mogućnostima za koje možda nisi ni znala da postoje.</p>
+  </div>
+ </div>
+</section>
+<section class="bn">
+ <div class="wrap">
+  <div class="bn-k sl sl-u">Što razmjena donosi</div>
+  <h2 class="bn-h sl sl-u">Više od jedne školske godine</h2>
+ </div>
+ <div class="bn-bar"><button class="bn-ar" data-dir="-1" type="button" aria-label="Prethodno"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><span>povuci u stranu</span><button class="bn-ar" data-dir="1" type="button" aria-label="Sljedeće"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+ <div class="bn-g">
+   <div class="bn-i sl sl-u"><span class="bn-n">01</span><h3>Drugačija škola</h3><p>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika. Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div>
+   <div class="bn-i sl sl-u"><span class="bn-n">02</span><h3>Kultura iznutra</h3><p>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div>
+   <div class="bn-i sl sl-u"><span class="bn-n">03</span><h3>Novi pogled na vlastiti život</h3><p>A upravo je u tome najveća vrijednost razmjene. Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div>
+   <div class="bn-i sl sl-u"><span class="bn-n">04</span><h3>U pravim godinama</h3><p>Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka. U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div>
+ </div>
+ <div class="bn-last sl sl-u"><p>Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p></div>
+</section>
+<section class="ag">
+ <div class="wrap">
+  <div class="ag-k sl sl-u">Agencija</div>
+  <h2 class="ag-h sl sl-u">Kako je nastao Abroad Club USA</h2>
+  <p class="ag-l sl sl-u">Dijeleći svoje iskustvo srednjoškolske razmjene u SAD-u okupila sam zajednicu od 17.000 mladih. Redovito su mi se javljali s pitanjima o troškovima, prijavi i mogućnostima odlaska na razmjenu. Tako je nastao Abroad Club USA.</p>
+  <figure class="ag-ph sl sl-u"><img src="img/anja-mama.jpg" alt="Anja i Diana Jenul"></figure>
+ </div>
+</section>
+
+<section class="tm">
+ <div class="wrap">
+  <h2 class="tm-h sl sl-u">Naš tim</h2>
+  <div class="tm-g">
+   <figure class="tm-c sl sl-u">
+    <div class="tm-ph"><img src="img/anja-portret.jpg" alt="Anja Gregoran Jenul"></div>
+    <figcaption><b>Anja Gregoran Jenul</b><span>Voditeljica marketinga i komunikacija</span></figcaption>
+   </figure>
+   <figure class="tm-c sl sl-u">
+    <div class="tm-ph tm-mono"><span>DJ</span></div>
+    <figcaption><b>Diana Jenul</b><span>Direktorica</span></figcaption>
+   </figure>
+   <figure class="tm-c sl sl-u">
+    <div class="tm-ph tm-mono"><span>MV</span></div>
+    <figcaption><b>Mateja Vrban</b><span>Voditeljica priprema iz engleskog jezika</span></figcaption>
+   </figure>
+   <figure class="tm-c sl sl-u">
+    <div class="tm-ph tm-mono"><span>MC</span></div>
+    <figcaption><b>Maja Cifrek</b><span>Magistra njemačkog jezika i književnosti</span></figcaption>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<section class="co">
+ <div class="wrap">
+  <div class="co-g">
+   <div><b>Tvrtka</b><span>OMNIA d.o.o., Rijeka, od 2016.</span></div>
+   <div><b>Uredi</b><span>Zagreb i Rijeka</span></div>
+   <div><b>Jezici</b><span>Ovjereni prijevodi, 25+ jezika</span></div>
+  </div>
+  <p class="co-n">Abroad Club USA je brend tvrtke OMNIA d.o.o., registrirane pri Trgovačkom sudu u Rijeci.</p>
+ </div>
+</section>
+
+<script>
+(function(){
+ var els=document.querySelectorAll('.sl');
+ if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+ var io=new IntersectionObserver(function(en){
+  en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})
+ },{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+ els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+/* The benefits strip is a slider on a phone only. The arrows step it by one
+   card and grey out at the ends, because a strip that can be swiped is not
+   obvious until something says so. */
+(function(){
+ var row=document.querySelector('.bn-g'); if(!row)return;
+ var pv=document.querySelector('.bn-ar[data-dir="-1"]'), nx=document.querySelector('.bn-ar[data-dir="1"]');
+ if(!pv||!nx)return;
+ function step(dir){
+   var c=row.firstElementChild; if(!c)return;
+   row.scrollBy({left:(c.getBoundingClientRect().width+24)*dir,behavior:'smooth'});
+ }
+ pv.addEventListener('click',function(){step(-1)});
+ nx.addEventListener('click',function(){step(1)});
+ function sync(){
+   pv.disabled=row.scrollLeft<6;
+   nx.disabled=row.scrollLeft>=row.scrollWidth-row.clientWidth-6;
+ }
+ row.addEventListener('scroll',sync); addEventListener('resize',sync); sync();
+})();
+</script>
+
+<style>
+#bsw{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:99;display:flex;gap:8px;
+ background:rgba(250,246,239,.94);backdrop-filter:blur(10px);border:1px solid #E6DFD2;border-radius:999px;
+ padding:8px 10px;box-shadow:0 18px 40px -22px rgba(35,27,28,.5);font-family:'Instrument Sans',sans-serif}
+#bsw button{border:0;cursor:pointer;border-radius:999px;padding:9px 15px;font-size:11px;font-weight:600;
+ letter-spacing:1.6px;text-transform:uppercase;background:none;color:#231B1C;display:flex;align-items:center;gap:8px}
+#bsw button i{width:15px;height:15px;border-radius:50%;display:block;border:1px solid rgba(35,27,28,.2)}
+#bsw button.on{background:#231B1C;color:#FFF6EE}
+</style>
+<div id="bsw">
+ <button data-c="#231B1C" class="on"><i style="background:#231B1C"></i>gotovo crna</button>
+ <button data-c="#254551"><i style="background:#254551"></i>tvoja teal</button>
+ <button data-c="#1B3140"><i style="background:#1B3140"></i>tamnija navy</button>
+</div>
+<script>
+document.getElementById('bsw').addEventListener('click',function(e){
+  var b=e.target.closest('button'); if(!b)return;
+  document.documentElement.style.setProperty('--bnbg',b.dataset.c);
+  this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+  document.querySelector('.bn').scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>
