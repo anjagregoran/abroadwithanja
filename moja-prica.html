@@ -63,44 +63,62 @@ a{color:inherit}
 
 /* agencija */
 
-/* ===== What the year actually gives you. Built as five numbered blocks
-   rather than five paragraphs, so a parent skimming the page can see the
-   benefits without reading every line. Two columns on a wide screen keeps
-   the page from turning into a scroll. ===== */
-.bn{background:var(--cream);padding:92px 0 96px}
-.bn-k{text-align:center;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
-.bn-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 50px;color:var(--ink)}
-.bn-g{display:grid;grid-template-columns:1fr 1fr;gap:38px 54px;max-width:1000px;margin:0 auto}
-.bn-i{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
-.bn-n{font-family:'Bodoni Moda',serif;font-size:21px;color:var(--red);line-height:1;padding-top:3px;min-width:30px}
-.bn-i h3{margin:0 0 8px;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;
-  font-weight:600;color:var(--ink);line-height:1.4}
-.bn-i p{margin:0;font-size:15.5px;line-height:1.7;color:#4A4042}
-.bn-last{grid-column:1/-1;border-top:1px solid var(--line);padding-top:34px;margin-top:6px}
-.bn-last p{font-family:'Bodoni Moda',serif;font-size:clamp(18px,1.9vw,23px);line-height:1.55;
-  color:var(--ink);max-width:40ch;margin:0 auto;text-align:center}
-@media(max-width:860px){
-  .bn{padding:58px 0 62px}
-  .bn-g{grid-template-columns:1fr;gap:30px}
-  .bn-h{margin-bottom:34px}
-  .bn-i p{font-size:14.5px}
+/* ===== What the year actually gives you. A dark band, because the page is
+   three light sections in a row and this is the part a parent should stop
+   at. On a wide screen all four benefits are visible at once; on a phone
+   they become a strip you swipe, which keeps the page short. ===== */
+.bn{background:#1B3140;color:#F4EFE7;padding:96px 0 100px;overflow:hidden}
+.bn-k{text-align:center;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--apricot);margin-bottom:12px}
+.bn-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 46px;color:#FFF6EE}
+.bn-g{display:grid;grid-template-columns:repeat(4,1fr);gap:56px 44px;max-width:1120px;margin:0 auto;padding:0 32px}
+.bn-i{border-top:1px solid rgba(255,213,184,.26);padding-top:22px;display:flex;flex-direction:column}
+.bn-n{font-family:'Bodoni Moda',serif;font-size:46px;line-height:1;color:var(--apricot)}
+.bn-i h3{margin:14px 0 10px;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;
+  font-weight:600;color:#FFF6EE;line-height:1.4}
+.bn-i p{margin:0;font-size:15px;line-height:1.72;color:rgba(244,239,231,.72)}
+.bn-last{max-width:1040px;margin:56px auto 0;text-align:center;
+  border-top:1px solid rgba(255,213,184,.26);padding-top:40px}
+.bn-last p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(19px,2.1vw,26px);
+  line-height:1.5;color:var(--apricot);max-width:42ch;margin:0 auto}
+/* The arrows only appear on a phone, where the row really is a slider. */
+.bn-bar{display:none;align-items:center;justify-content:center;gap:16px;margin:0 0 30px}
+.bn-bar span{font-size:10.5px;letter-spacing:2.6px;text-transform:uppercase;color:rgba(255,213,184,.62)}
+.bn-ar{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,213,184,.38);background:none;
+  color:var(--apricot);cursor:pointer;display:grid;place-items:center;
+  transition:background .25s,border-color .25s,opacity .25s}
+.bn-ar:hover{background:rgba(255,213,184,.14);border-color:var(--apricot)}
+.bn-ar:disabled{opacity:.28;cursor:default}
+.bn-ar svg{width:15px;height:15px}
+@media(max-width:900px){
+  .bn{padding:60px 0 66px}
+  .bn-h{margin-bottom:22px}
+  .bn-bar{display:flex}
+  .bn-g{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(262px,84%);
+    gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;
+    padding:4px 22px 26px;scrollbar-width:none}
+  .bn-g::-webkit-scrollbar{display:none}
+  .bn-i{scroll-snap-align:center}
+  .bn-last{margin-top:16px;padding:34px 22px 0}
 }
-.ag{background:var(--cream);padding:86px 0 90px}
-.ag-k{text-align:center;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
-.ag-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 16px;color:var(--ink)}
-.ag-l{text-align:center;max-width:620px;margin:0 auto 54px;font-size:16.5px;color:#4A4042}
-.ag-ph{max-width:330px;margin:0 auto;border-radius:18px;overflow:hidden;
-  box-shadow:0 30px 54px -44px rgba(35,27,28,.6)}
-.ag-ph img{display:block;width:100%;height:auto}
-@media(max-width:700px){.ag-ph{max-width:260px}}
-.ag-r{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;max-width:980px;margin:0 auto 54px}
-.ag-r:last-of-type{margin-bottom:0}
-.ag-r:nth-of-type(even) .ag-ph{order:2}
-.ag-ph{border-radius:22px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 34px 60px -46px rgba(35,27,28,.6)}
-.ag-ph img{width:100%;height:100%;object-fit:cover;display:block}
-.ag-n{font-size:10.5px;letter-spacing:3.4px;text-transform:uppercase;font-weight:600;color:var(--red);margin-bottom:12px}
-.ag-r h3{font-family:'Bodoni Moda',serif;font-weight:500;font-size:26px;line-height:1.18;margin:0 0 12px}
-.ag-r p{font-size:16px;color:#4A4042;margin:0}
+/* ===== How the agency started. The photo stands upright beside the words
+   rather than under them, so the section reads as one thing and the page
+   keeps its height. ===== */
+.ag{background:var(--cream);padding:86px 0 92px}
+.ag-g{display:grid;grid-template-columns:.78fr 1.22fr;gap:62px;align-items:center;max-width:1020px;margin:0 auto}
+.ag-ph{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:3/4;
+  box-shadow:0 34px 60px -46px rgba(35,27,28,.6)}
+.ag-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ag-k{font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.ag-h{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);
+  line-height:1.14;margin:0 0 18px;color:var(--ink)}
+.ag-l{font-size:16.5px;line-height:1.75;color:#4A4042;margin:0;max-width:48ch}
+@media(max-width:860px){
+  .ag{padding:58px 0 64px}
+  .ag-g{grid-template-columns:1fr;gap:30px}
+  .ag-ph{max-width:300px;margin:0 auto}
+  .ag-k,.ag-h,.ag-l{text-align:center}
+  .ag-l{margin:0 auto}
+}
 .co{padding:72px 0 86px}
 .co-g{display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:980px;margin:0 auto;border-top:1px solid var(--line)}
 .co-g div{padding:22px 20px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
@@ -163,21 +181,26 @@ a{color:inherit}
  <div class="wrap">
   <div class="bn-k sl sl-u">Što razmjena donosi</div>
   <h2 class="bn-h sl sl-u">Više od jedne školske godine</h2>
-  <div class="bn-g">
-   <div class="bn-i sl sl-u"><span class="bn-n">01</span><div><h3>Drugačija škola</h3><p>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika. Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div></div>
-   <div class="bn-i sl sl-u"><span class="bn-n">02</span><div><h3>Kultura iznutra</h3><p>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div></div>
-   <div class="bn-i sl sl-u"><span class="bn-n">03</span><div><h3>Novi pogled na vlastiti život</h3><p>A upravo je u tome najveća vrijednost razmjene. Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div></div>
-   <div class="bn-i sl sl-u"><span class="bn-n">04</span><div><h3>U pravim godinama</h3><p>Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka. U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div></div>
-   <div class="bn-last sl sl-u"><p>Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p></div>
-  </div>
  </div>
+ <div class="bn-bar"><button class="bn-ar" data-dir="-1" type="button" aria-label="Prethodno"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><span>povuci u stranu</span><button class="bn-ar" data-dir="1" type="button" aria-label="Sljedeće"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+ <div class="bn-g">
+   <div class="bn-i sl sl-u"><span class="bn-n">01</span><h3>Drugačija škola</h3><p>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika. Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima učenika. Imaš priliku birati predmete prema onome što te zanima, isprobati aktivnosti koje možda nikada prije nisi imala priliku i iskusiti školski život u kojem ocjene nisu uvijek u središtu svega.</p></div>
+   <div class="bn-i sl sl-u"><span class="bn-n">02</span><h3>Kultura iznutra</h3><p>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja. Otkrivaš kako izgleda život ljudi koji su odrasli u potpuno drugačijem okruženju od tvoga, kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga na koji si navikla.</p></div>
+   <div class="bn-i sl sl-u"><span class="bn-n">03</span><h3>Novi pogled na vlastiti život</h3><p>A upravo je u tome najveća vrijednost razmjene. Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Preispituješ stvari koje si do tada uzimala zdravo za gotovo, bolje razumiješ što cijeniš kod života u Hrvatskoj, a što bi možda voljela da je drugačije. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</p></div>
+   <div class="bn-i sl sl-u"><span class="bn-n">04</span><h3>U pravim godinama</h3><p>Mislim da je neprocjenjivo imati priliku proširiti vidike na toliko područja u tako mladoj dobi, pogotovo prije donošenja velikih životnih odluka. U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina.</p></div>
+ </div>
+ <div class="bn-last sl sl-u"><p>Kući se vraćaš s puno širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to, po meni, najveće bogatstvo koje ti razmjena može donijeti.</p></div>
 </section>
 <section class="ag">
  <div class="wrap">
-  <div class="ag-k sl sl-u">Agencija</div>
-  <h2 class="ag-h sl sl-u">Kako je nastao Abroad Club USA</h2>
-  <p class="ag-l sl sl-u">Dijeleći svoje iskustvo srednjoškolske razmjene u SAD-u okupila sam zajednicu od 17.000 mladih. Redovito su mi se javljali s pitanjima o troškovima, prijavi i mogućnostima odlaska na razmjenu. Tako je nastao Abroad Club USA.</p>
-  <figure class="ag-ph sl sl-u"><img src="img/anja-mama.jpg" alt="Anja i Diana Jenul"></figure>
+  <div class="ag-g">
+   <figure class="ag-ph sl sl-l"><img src="img/anja-mama.jpg" alt="Anja i Diana Jenul"></figure>
+   <div class="sl sl-r">
+    <div class="ag-k">Agencija</div>
+    <h2 class="ag-h">Kako je nastao Abroad Club USA</h2>
+    <p class="ag-l">Dijeleći svoje iskustvo srednjoškolske razmjene u SAD-u okupila sam zajednicu od 17.000 mladih. Redovito su mi se javljali s pitanjima o troškovima, prijavi i mogućnostima odlaska na razmjenu. Tako je nastao Abroad Club USA.</p>
+   </div>
+  </div>
  </div>
 </section>
 
@@ -224,6 +247,27 @@ a{color:inherit}
   en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})
  },{threshold:.15,rootMargin:'0px 0px -8% 0px'});
  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+/* The benefits strip is a slider on a phone only. The arrows step it by one
+   card and grey out at the ends, because a strip that can be swiped is not
+   obvious until something says so. */
+(function(){
+ var row=document.querySelector('.bn-g'); if(!row)return;
+ var pv=document.querySelector('.bn-ar[data-dir="-1"]'), nx=document.querySelector('.bn-ar[data-dir="1"]');
+ if(!pv||!nx)return;
+ function step(dir){
+   var c=row.firstElementChild; if(!c)return;
+   row.scrollBy({left:(c.getBoundingClientRect().width+24)*dir,behavior:'smooth'});
+ }
+ pv.addEventListener('click',function(){step(-1)});
+ nx.addEventListener('click',function(){step(1)});
+ function sync(){
+   pv.disabled=row.scrollLeft<6;
+   nx.disabled=row.scrollLeft>=row.scrollWidth-row.clientWidth-6;
+ }
+ row.addEventListener('scroll',sync); addEventListener('resize',sync); sync();
 })();
 </script>
 </body>
