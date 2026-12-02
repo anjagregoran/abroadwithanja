@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Moja priča | Abroad Club USA</title>
+<title>O nama | Abroad Club USA</title>
 <meta name="description" content="Anja je školsku godinu 2023./24. provela na razmjeni u SAD-u. Ovdje je njezina priča i razlog zašto danas pomaže mladima da odu na razmjenu u Ameriku.">
 <link rel="icon" href="favicon.ico?v=9" sizes="any">
 <link rel="icon" href="favicon.svg?v=9" type="image/svg+xml">
@@ -18,7 +18,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:'Instrument Sans',sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.wrap{max-width:1340px;margin:0 auto;padding:0 clamp(22px,4.2vw,64px)}
 
 /* nav */
 .nv{position:relative;z-index:5;background:var(--teal);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:20px 42px}
@@ -30,15 +30,21 @@ a{color:inherit}
 @media(max-width:860px){.nv{grid-template-columns:1fr;justify-items:center;gap:12px;padding:16px 20px}.nv-l,.nv-r{gap:22px;justify-content:center}}
 
 /* story */
-.st{padding:120px 0 110px}
-.st .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:84px;align-items:center}
-.st-ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px;box-shadow:0 50px 90px -50px rgba(35,27,28,.6)}
+.st{padding:62px 0 56px}
+.st .wrap{display:grid;grid-template-columns:.72fr 1.28fr;gap:58px;align-items:center}
+.st-ph{position:relative;aspect-ratio:5/6;overflow:hidden;border-radius:6px;box-shadow:0 50px 90px -50px rgba(35,27,28,.6)}
 .st-ph img{width:100%;height:100%;object-fit:cover;object-position:46% 50%;display:block}
 .st-k{font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:14px}
 .st h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(34px,4.3vw,56px);line-height:1.12;letter-spacing:.01em;margin:0 0 24px;color:var(--ink)}
-.st p{font-size:17px;color:#4A4042;margin:0 0 16px;max-width:62ch}
+.st p{font-size:16.5px;color:#4A4042;margin:0 0 14px;max-width:68ch}
+/* The rest of the story runs across the page in three columns instead of
+   falling further down it, which is what made the page feel long. */
+.st-more{grid-column:1/-1;border-top:1px solid var(--line);margin-top:40px;padding-top:28px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.st-more p{font-size:15.5px;line-height:1.72;margin:0;max-width:none}
 .hl{color:var(--ink);font-weight:500;background:linear-gradient(transparent 60%,rgba(242,229,143,.8) 60%)}
-@media(max-width:860px){.st{padding:64px 0 70px}.st .wrap{grid-template-columns:1fr;gap:38px}.st-ph{max-width:320px;margin:0 auto;width:100%}.st h1{font-size:30px}.st p{font-size:15.5px}}
+@media(max-width:980px){.st-more{grid-template-columns:1fr;gap:16px;margin-top:34px;padding-top:26px}}
+@media(max-width:860px){.st{padding:54px 0 56px}.st .wrap{grid-template-columns:1fr;gap:34px}.st-ph{max-width:320px;margin:0 auto;width:100%}.st h1{font-size:30px}.st p{font-size:15.5px}}
 
 /* slide in */
 .sl{opacity:0;transition:opacity 1s cubic-bezier(.22,.61,.36,1),transform 1s cubic-bezier(.22,.61,.36,1)}
@@ -55,7 +61,7 @@ a{color:inherit}
 @media(prefers-reduced-motion:reduce){.sl{opacity:1;transform:none;transition:none}}
 
 /* end */
-.end{background:var(--teal);color:var(--peach);text-align:center;padding:84px 0 90px}
+.end{background:var(--teal);color:var(--peach);text-align:center;padding:60px 0 66px}
 .end h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(26px,3vw,40px);margin:0 0 12px}
 .end p{max-width:48ch;margin:0 auto 26px;color:rgba(255,230,214,.85)}
 .end .btn{display:inline-block;background:var(--apricot);color:var(--teal);text-decoration:none;font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:600;padding:18px 34px;border-radius:2px;transition:background .3s,color .3s}
@@ -67,18 +73,18 @@ a{color:inherit}
    three light sections in a row and this is the part a parent should stop
    at. On a wide screen all four benefits are visible at once; on a phone
    they become a strip you swipe, which keeps the page short. ===== */
-.bn{background:#1B3140;color:#F4EFE7;padding:96px 0 100px;overflow:hidden}
+.bn{background:#1B3140;color:#F4EFE7;padding:68px 0 72px;overflow:hidden}
 .bn-k{text-align:center;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--apricot);margin-bottom:12px}
-.bn-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 46px;color:#FFF6EE}
-.bn-g{display:grid;grid-template-columns:repeat(4,1fr);gap:56px 44px;max-width:1120px;margin:0 auto;padding:0 32px}
-.bn-i{border-top:1px solid rgba(255,213,184,.26);padding-top:22px;display:flex;flex-direction:column}
-.bn-n{font-family:'Bodoni Moda',serif;font-size:46px;line-height:1;color:var(--apricot)}
-.bn-i h3{margin:14px 0 10px;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;
+.bn-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 34px;color:#FFF6EE}
+.bn-g{display:grid;grid-template-columns:repeat(4,1fr);gap:38px;max-width:1340px;margin:0 auto;padding:0 clamp(22px,4.2vw,64px)}
+.bn-i{border-top:1px solid rgba(255,213,184,.26);padding-top:18px;display:flex;flex-direction:column}
+.bn-n{font-family:'Bodoni Moda',serif;font-size:38px;line-height:1;color:var(--apricot)}
+.bn-i h3{margin:10px 0 8px;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;
   font-weight:600;color:#FFF6EE;line-height:1.4}
-.bn-i p{margin:0;font-size:15px;line-height:1.72;color:rgba(244,239,231,.72)}
-.bn-last{max-width:1040px;margin:56px auto 0;text-align:center;
-  border-top:1px solid rgba(255,213,184,.26);padding-top:40px}
-.bn-last p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(19px,2.1vw,26px);
+.bn-i p{margin:0;font-size:14.5px;line-height:1.66;color:rgba(244,239,231,.72)}
+.bn-last{max-width:1040px;margin:38px auto 0;text-align:center;
+  border-top:1px solid rgba(255,213,184,.26);padding-top:28px}
+.bn-last p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(18px,1.9vw,23px);
   line-height:1.5;color:var(--apricot);max-width:42ch;margin:0 auto}
 /* The arrows only appear on a phone, where the row really is a slider. */
 .bn-bar{display:none;align-items:center;justify-content:center;gap:16px;margin:0 0 30px}
@@ -90,7 +96,7 @@ a{color:inherit}
 .bn-ar:disabled{opacity:.28;cursor:default}
 .bn-ar svg{width:15px;height:15px}
 @media(max-width:900px){
-  .bn{padding:60px 0 66px}
+  .bn{padding:52px 0 56px}
   .bn-h{margin-bottom:22px}
   .bn-bar{display:flex}
   .bn-g{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(262px,84%);
@@ -103,25 +109,28 @@ a{color:inherit}
 /* ===== How the agency started. The photo stands upright beside the words
    rather than under them, so the section reads as one thing and the page
    keeps its height. ===== */
-.ag{background:var(--cream);padding:86px 0 92px}
-.ag-g{display:grid;grid-template-columns:.78fr 1.22fr;gap:62px;align-items:center;max-width:1020px;margin:0 auto}
-.ag-ph{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:3/4;
+.ag{background:var(--cream);padding:64px 0 70px}
+.ag-g{display:grid;grid-template-columns:.66fr 1.34fr;gap:58px;align-items:center;max-width:1240px;margin:0 auto}
+.ag-ph{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5;
   box-shadow:0 34px 60px -46px rgba(35,27,28,.6)}
 .ag-ph img{display:block;width:100%;height:100%;object-fit:cover}
 .ag-k{font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
 .ag-h{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);
   line-height:1.14;margin:0 0 18px;color:var(--ink)}
-.ag-l{font-size:16.5px;line-height:1.75;color:#4A4042;margin:0 0 14px;max-width:48ch}
+.ag-tx{display:grid;grid-template-columns:1fr 1fr;gap:38px}
+.ag-tx .ag-k,.ag-tx .ag-h{grid-column:1/-1}
+.ag-l{font-size:16px;line-height:1.72;color:#4A4042;margin:0;max-width:none}
 .ag-l:last-child{margin-bottom:0}
 @media(max-width:860px){
-  .ag{padding:58px 0 64px}
-  .ag-g{grid-template-columns:1fr;gap:30px}
+  .ag{padding:50px 0 54px}
+  .ag-g{grid-template-columns:1fr;gap:26px}
+  .ag-tx{grid-template-columns:1fr;gap:14px}
   .ag-ph{max-width:300px;margin:0 auto}
   .ag-k,.ag-h,.ag-l{text-align:center}
   .ag-l{margin:0 auto}
 }
-.co{padding:72px 0 86px}
-.co-g{display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:980px;margin:0 auto;border-top:1px solid var(--line)}
+.co{padding:50px 0 62px}
+.co-g{display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:1240px;margin:0 auto;border-top:1px solid var(--line)}
 .co-g div{padding:22px 20px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
 .co-g div:last-child{border-right:0}
 .co-g b{display:block;font-size:10px;letter-spacing:2.6px;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:7px}
@@ -129,21 +138,21 @@ a{color:inherit}
 .co-n{max-width:720px;margin:26px auto 0;text-align:center;font-size:13.5px;line-height:1.7;color:var(--mid)}
 @media(max-width:860px){.ag{padding:58px 0 62px}.ag-r{grid-template-columns:1fr;gap:26px;margin-bottom:38px}.ag-r:nth-of-type(even) .ag-ph{order:0}.co{padding:48px 0 60px}.co-g{grid-template-columns:1fr}.co-g div{border-right:0}}
 
-.tm{padding:84px 0 92px}
+.tm{padding:54px 0 58px}
 .tm-k{text-align:center;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
-.tm-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 50px;color:var(--ink)}
-.tm-g{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;max-width:1000px;margin:0 auto}
+.tm-h{text-align:center;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(26px,3vw,40px);margin:0 0 34px;color:var(--ink)}
+.tm-g{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;max-width:1240px;margin:0 auto}
 .tm-c{margin:0}
-.tm-ph{aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:var(--cream);box-shadow:0 28px 50px -42px rgba(35,27,28,.6)}
+.tm-ph{aspect-ratio:1/1;border-radius:18px;overflow:hidden;background:var(--cream);box-shadow:0 28px 50px -42px rgba(35,27,28,.6)}
 .tm-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .tm-c:hover .tm-ph img{transform:scale(1.04)}
 .tm-mono{display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#F2EDE3,#E8DCD4)}
 .tm-mono span{font-family:'Bodoni Moda',serif;font-size:40px;color:rgba(158,27,30,.35)}
-.tm-c figcaption{padding-top:16px}
+.tm-c figcaption{padding-top:13px}
 .tm-c b{display:block;font-family:'Bodoni Moda',serif;font-weight:500;font-size:18px;margin-bottom:4px}
 .tm-c span{font-size:13.5px;color:var(--mid);line-height:1.5}
 .tm-c:nth-child(2) .tm-ph{transition-delay:.08s}
-@media(max-width:860px){.tm{padding:52px 0 58px}.tm-g{grid-template-columns:repeat(2,1fr);gap:20px}.tm-h{margin-bottom:34px}}
+@media(max-width:860px){.tm{padding:46px 0 50px}.tm-g{grid-template-columns:repeat(2,1fr);gap:20px}.tm-h{margin-bottom:34px}}
 .sl.sl-u{transition-duration:.9s}
 .tm-c:nth-child(1){transition-delay:0s}
 .tm-c:nth-child(2){transition-delay:.12s}
@@ -172,6 +181,8 @@ a{color:inherit}
    <h1 class="sl sl-r">Bok! Ja sam Anja i dolazim iz Hrvatske.</h1>
    <p class="sl sl-u">Godine 2023. otišla sam na srednjoškolsku razmjenu u SAD preko agencije BHV Education, čiji sam program sama financirala. Plan je bio provesti cijelu školsku godinu u Americi, a tada još nisam ni slutila koliko će to iskustvo utjecati na moj daljnji život.</p>
    <p class="sl sl-u">Ono najvrjednije što mi je razmjena donijela zapravo su ljudi, <span class="hl">prijatelji za cijeli život, druga obitelj i sestra koju sam pronašla na drugom kraju svijeta.</span> Zahvaljujući njima, Amerika je postala moj drugi dom, a veze koje sam ondje stvorila ostale su važan dio mog života i nakon završetka razmjene.</p>
+  </div>
+  <div class="st-more">
    <p class="sl sl-u">Ovdje dijelim svoja iskustva, praktične savjete i sve ono što bih voljela da mi je netko rekao prije odlaska, od toga <span class="hl">kako se prijaviti na godinu razmjene</span> do toga kako je najbolje iskoristiti i učiniti <span class="hl">najboljom godinom svog života</span>.</p>
    <p class="sl sl-u">Pišem i o tome kako život u inozemstvu stvarno izgleda, kako se odvažiti na izlazak iz zone komfora, steći samopouzdanje i otkriti što zapravo želiš od života.</p>
    <p class="sl sl-u">Posebno me veseli što svojim iskustvom mogu pomoći drugima da ostvare želju za odlaskom u Ameriku, bilo da je riječ o srednjoškolskoj razmjeni, studiju ili programu od nekoliko tjedana. Iz vlastitog iskustva znam koliko ti odlazak u svijet u mladosti može proširiti vidike i koliko toga možeš naučiti o sebi, drugim ljudima i mogućnostima za koje možda nisi ni znala da postoje.</p>
@@ -196,7 +207,7 @@ a{color:inherit}
  <div class="wrap">
   <div class="ag-g">
    <figure class="ag-ph sl sl-l"><img src="img/anja-mama.jpg" alt="Anja i Diana Jenul"></figure>
-   <div class="sl sl-r">
+   <div class="sl sl-r ag-tx">
     <div class="ag-k">Agencija</div>
     <h2 class="ag-h">Kako je nastao Abroad Club USA</h2>
     <p class="ag-l">Dijeleći svoje iskustvo srednjoškolske razmjene u SAD-u okupila sam zajednicu od 17.000 mladih. Njihova pitanja o troškovima, prijavi i izboru programa pokazala su mi koliko je teško doći do pouzdanih informacija na jednom mjestu.</p>
