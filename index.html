@@ -1451,6 +1451,31 @@ body.en .prg{display:none}
   .why2-ph{margin-left:0!important}
   .why2-tx{padding:84px 0!important}
 }
+/* Seven benefits read as a wall of text when every heading was tiny tracked
+   caps and every body line had the same weight. Now the eye gets seven short
+   serif headlines with a number beside them, and the explanation sits back a
+   step underneath, so the benefits can be taken in at a glance. */
+@media(min-width:901px){
+  .why2-g{counter-reset:wb;grid-template-columns:1fr 1fr!important;gap:46px 72px!important;max-width:940px!important}
+  .why2-tx{padding:92px 0!important}
+}
+.why2-g{counter-reset:wb}
+.why2-b{counter-increment:wb;position:relative;padding-top:18px;border-top:1px solid rgba(255,214,184,.26)}
+.why2-b b{font-family:'Playfair Display',serif!important;font-weight:400!important;
+  font-size:19.5px!important;letter-spacing:0!important;text-transform:none!important;
+  color:#FFF6EE!important;line-height:1.3;margin-bottom:9px!important;padding-left:38px}
+.why2-b b::before{content:counter(wb,decimal-leading-zero);position:absolute;left:0;top:18px;
+  font-family:'Instrument Sans',sans-serif;font-size:11px;font-weight:500;letter-spacing:1.6px;
+  color:#FFD5B8;opacity:.75;line-height:1.95}
+.why2-b p{font-size:14.5px!important;line-height:1.78!important;
+  color:rgba(255,246,238,.68)!important;padding-left:38px}
+@media(max-width:900px){
+  .why2-g{gap:26px!important}
+  .why2-b{padding-top:14px}
+  .why2-b b{font-size:17px!important;padding-left:30px;margin-bottom:6px!important}
+  .why2-b b::before{top:14px;font-size:10px;line-height:1.85}
+  .why2-b p{font-size:13.5px!important;line-height:1.72!important;padding-left:30px}
+}
 </style>
 </head>
 <body>
