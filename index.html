@@ -1456,7 +1456,10 @@ body.en .prg{display:none}
    serif headlines with a number beside them, and the explanation sits back a
    step underneath, so the benefits can be taken in at a glance. */
 @media(min-width:901px){
-  .why2-g{counter-reset:wb;grid-template-columns:1fr 1fr!important;gap:46px 72px!important;max-width:940px!important}
+  .why2-g{counter-reset:wb;grid-template-columns:1fr 1fr!important;gap:46px 60px!important;max-width:880px!important}
+  /* photo plus text has to stay inside a 1440 wide window, so the gap and
+     the text block are sized to fit next to the clip rather than run past it. */
+  .why2{column-gap:clamp(32px,3.2vw,64px)!important}
   .why2-tx{padding:92px 0!important}
 }
 .why2-g{counter-reset:wb}
@@ -1475,6 +1478,17 @@ body.en .prg{display:none}
   .why2-b b{font-size:17px!important;padding-left:30px;margin-bottom:6px!important}
   .why2-b b::before{top:14px;font-size:10px;line-height:1.85}
   .why2-b p{font-size:13.5px!important;line-height:1.72!important;padding-left:30px}
+}
+/* The lead and the closing line moved here from the O nama page, which no
+   longer carries this block. The closing line is set apart in italic so the
+   section ends on a thought rather than on the last list item. */
+.why2-lead{max-width:640px;margin:-24px 0 40px;font-size:16px;line-height:1.7;color:rgba(255,246,238,.75)}
+.why2-end{max-width:760px;margin:46px 0 0;padding-top:30px;border-top:1px solid rgba(255,214,184,.26);
+  font-family:'Playfair Display',serif;font-style:italic;font-weight:400;
+  font-size:19px;line-height:1.62;color:#FFD5B8}
+@media(max-width:900px){
+  .why2-lead{margin:-10px 0 24px;font-size:14.5px}
+  .why2-end{margin-top:30px;padding-top:22px;font-size:16px}
 }
 </style>
 </head>
@@ -1571,23 +1585,25 @@ body.en .prg{display:none}
   <div class="why2-ph"><video src="vid/once45.mp4" poster="vid/once45.jpg" autoplay muted loop playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true"></video><button class="sndbtn" type="button" aria-label="Uključi zvuk" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="m16.5 9.5 5 5m0-5-5 5"/></svg></button></div>
   <div class="why2-tx">
     <p class="why2-h"><span lang-hr>Godina koja donosi više</span></p>
+    <p class="why2-lead"><span lang-hr>Godina razmjene puno je više od odlaska u drugu zemlju i učenja engleskog jezika.</span></p>
     <div class="why2-g">
       <div class="why2-b"><b><span lang-hr>Engleski kao dio svakodnevice</span></b><p><span lang-hr>Kroz nastavu, život u američkoj obitelji i druženje s vršnjacima svakodnevno koristiš engleski jezik. S vremenom se izražavaš sve spontanije i sigurnije, jer jezik usvajaš kroz iskustvo, a ne samo kroz nastavu.</span></p></div>
     <div class="why2-b"><b><span lang-hr>Samostalnost i samopouzdanje</span></b><p><span lang-hr>Nova sredina donosi nove izazove i odgovornosti. Svladavajući ih, postaješ samostalniji, sigurniji u sebe i svjesniji vlastitih mogućnosti.</span></p></div>
     <div class="why2-b"><b><span lang-hr>Nova poznanstva i trajne uspomene</span></b><p><span lang-hr>S obitelji domaćinom, školskim prijateljima i drugim učenicima dijeliš svakodnevne trenutke i stvaraš uspomene. Neka od tih poznanstava prerastaju u prijateljstva za cijeli život.</span></p></div>
       <div class="why2-b"><b><span lang-hr>Drugačiji pristup školovanju</span></b><p><span lang-hr>Upoznaješ drugačiji obrazovni sustav, u kojem se uz akademski uspjeh velika važnost pridaje sportu, umjetnosti, timskom radu i razvoju osobnih interesa. Imaš priliku birati predmete prema vlastitim interesima i iskusiti školski život u kojem uspjeh nije određen isključivo ocjenama.</span></p></div>
-      <div class="why2-b"><b><span lang-hr>Kultura iznutra</span></b><p><span lang-hr>Život u američkoj obitelji omogućuje ti da američku kulturu upoznaš na autentičan način. Postaješ dio njihove svakodnevice, upoznaješ običaje i tradicije te otkrivaš drugačije navike, vrijednosti i poglede na svijet.</span></p></div>
-      <div class="why2-b"><b><span lang-hr>Novi pogled na vlastiti život</span></b><p><span lang-hr>Upoznajući drugačiji način života, počinješ iz nove perspektive promatrati i vlastiti. Otkrivaju ti se nove mogućnosti, šire se tvoji horizonti i jasnije prepoznaješ gdje želiš studirati, živjeti i kakvu budućnost želiš graditi.</span></p></div>
+      <div class="why2-b"><b><span lang-hr>Kultura iznutra</span></b><p><span lang-hr>Život u američkoj obitelji omogućuje ti da američku kulturu upoznaš na autentičan način. Postaješ dio njihove svakodnevice, upoznaješ običaje i tradicije te otkrivaš drugačije navike, vrijednosti i poglede na svijet. Otkrivaš kako funkcionira njihovo društvo i koliko se njihov pogled na svijet razlikuje od onoga koji poznaješ.</span></p></div>
+      <div class="why2-b"><b><span lang-hr>Novi pogled na vlastiti život</span></b><p><span lang-hr>Upoznajući drugačiji način života, počinješ iz nove perspektive promatrati i vlastiti. Preispituješ ono što ti je do tada bilo samo po sebi razumljivo i jasnije vidiš što cijeniš kod života u Hrvatskoj. Otkrivaju ti se nove mogućnosti, šire se tvoji horizonti i jasnije prepoznaješ gdje želiš studirati, živjeti i kakvu budućnost želiš graditi.</span></p></div>
       <div class="why2-b"><b><span lang-hr>Iskustvo u pravom trenutku</span></b><p><span lang-hr>U samo godinu dana stječeš životna iskustva, znanja i samostalnost za koje bi ti u poznatom okruženju možda trebale godine. I to u razdoblju života kada tek oblikuješ vlastite stavove, otkrivaš svoje mogućnosti i pripremaš se za donošenje važnih životnih odluka.</span></p></div>
       <div class="why2-b"><b><span lang-hr>Trenuci koje znaš iz filmova</span></b><p><span lang-hr>Homecoming, prom, navijanje na utakmicama i dan kad cijela škola nosi iste boje. Sve ono što do sada poznaješ samo iz filmova proživiš uživo, kao dio škole, a ne kao gost.</span></p></div>
     </div>
+    <p class="why2-end"><span lang-hr>Kući se vraćaš sa širim pogledom na svijet, otvorenijim umom i boljim razumijevanjem sebe. I upravo je to najveće bogatstvo koje ti razmjena može donijeti.</span></p>
   </div>
 </section>
 
 <section class="ona" id="onama"><div class="w">
   <div class="ona-why" id="zasto"><h3 class="ona-why-h"><span lang-hr>Zašto mi</span></h3>
   <div class="ona-grid">
-    <div class="ona-c"><span class="ona-n">01</span><h4><span lang-hr>Iskustvo iz prve ruke</span></h4><p><span lang-hr>I sami smo prošli iskustvo srednjoškolske razmjene u SAD-u, od prijave do povratka kući. Zato razumijemo pitanja, očekivanja i izazove koji prate odlazak. Anja, koja je tu godinu provela 2023./24., i danas je u kontaktu sa svojom obitelji domaćinom, a njezina američka host mama i sama sudjeluje u programu razmjene.</span></p></div>
+    <div class="ona-c"><span class="ona-n">01</span><h4><span lang-hr>Iskustvo iz prve ruke</span></h4><p><span lang-hr>Srednjoškolsku razmjenu u SAD-u poznajemo iz vlastitog iskustva, od prvih koraka prijave do povratka kući. Naša voditeljica marketinga Anja provela je školsku godinu 2023./24. na razmjeni, a sa svojom je američkom obitelji i danas u kontaktu. Upravo zato razumijemo pitanja, očekivanja i izazove koji te prate na tom putu.</span></p></div>
     <div class="ona-c"><span class="ona-n">02</span><h4><span lang-hr>Stručna priprema iz engleskog jezika</span></h4><p><span lang-hr>Jezična priprema važan je dio prijave na razmjenu. Kod nas je vodi magistra engleskog jezika s iskustvom u obrazovanju. Pomaže ti procijeniti trenutačno znanje, pripremiti se za jezičnu provjeru i steći veću sigurnost u korištenju engleskog.</span></p></div>
     <div class="ona-c"><span class="ona-n">03</span><h4><span lang-hr>Prijevodi na jednom mjestu</span></h4><p><span lang-hr>Prijepis ocjena, liječnička dokumentacija i preporuke često zahtijevaju prijevod na engleski jezik. Kako bismo ti olakšali prijavu, potrebne prijevode izrađuju naši sudski tumači. Sve možeš riješiti na jednom mjestu, bez traženja dodatnih usluga i zasebnih troškova prijevoda.</span></p></div>
     <div class="ona-c"><span class="ona-n">04</span><h4><span lang-hr>Podrška pri organizaciji putovanja</span></h4><p><span lang-hr>Odlazak u SAD, osobito ako prvi put putuješ samostalno, može izazvati mnogo pitanja. Budući da smo i sami više puta putovali u Ameriku, pomoći ćemo ti pri organizaciji puta i pripremi za polazak. Na raspolaganju smo i roditeljima kako bi na vrijeme imali sve potrebne informacije.</span></p></div>
