@@ -1345,16 +1345,19 @@ body.en .rp-lead{display:none!important}
 .why2-ph{position:relative;width:clamp(300px,30vw,440px);aspect-ratio:9/16;overflow:hidden;margin-left:8vw}
 .why2-ph img,.why2-ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .why2-tx{background:var(--beige);padding:84px 7vw 84px 5vw;display:flex;flex-direction:column;justify-content:center}
-.why2-h{max-width:520px;margin:0 0 46px;font-family:'Playfair Display',serif;font-weight:400;
+.why2-h{max-width:620px;margin:0 0 40px;font-family:'Playfair Display',serif;font-weight:400;
   font-size:clamp(30px,3.3vw,44px);line-height:1.18;letter-spacing:-.3px;color:var(--ink)}
-.why2-b{max-width:520px;margin-bottom:34px}
-.why2-b:last-child{margin-bottom:0}
+/* Seven points now, so they run in two columns. One column would have made
+   this section twice as tall for the same words. */
+.why2-g{display:grid;grid-template-columns:1fr 1fr;gap:30px 46px;max-width:860px}
+.why2-b{max-width:none;margin-bottom:0}
 .why2-b b{display:block;font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:11px;letter-spacing:3.4px;
   text-transform:uppercase;color:#9E1B1E;margin-bottom:12px}
 .why2-b p{margin:0;font-size:15.5px;line-height:1.7;color:var(--deep)}
 @media(max-width:900px){.why2{grid-template-columns:auto 1fr;align-items:start;margin-top:64px;padding:40px 0 44px}.why2-ph{width:34vw;height:auto;min-height:0;aspect-ratio:9/16;margin:0 0 0 18px;align-self:center}
   .why2-tx{padding:0 18px 0 16px}.why2-h{margin-bottom:22px;font-size:24px}
-  .why2-b{margin-bottom:22px}.why2-b b{font-size:9.5px;letter-spacing:2.2px;margin-bottom:8px}.why2-b p{font-size:13.5px;line-height:1.6}}
+  .why2-g{grid-template-columns:1fr;gap:20px}
+  .why2-b{margin-bottom:0}.why2-b b{font-size:9.5px;letter-spacing:2.2px;margin-bottom:8px}.why2-b p{font-size:13.5px;line-height:1.6}}
 
 .pg{max-width:470px;padding-top:0;overflow:hidden}
 .pg-ph{margin:0 -42px 24px;height:195px;overflow:hidden}
@@ -1543,9 +1546,15 @@ body.en .prg{display:none}
   <div class="why2-ph"><video src="vid/once45.mp4" poster="vid/once45.jpg" autoplay muted loop playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true"></video><button class="sndbtn" type="button" aria-label="Uključi zvuk" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="m16.5 9.5 5 5m0-5-5 5"/></svg></button></div>
   <div class="why2-tx">
     <p class="why2-h"><span lang-hr>Godina koja donosi više</span></p>
-    <div class="why2-b"><b><span lang-hr>Engleski kao dio svakodnevice</span></b><p><span lang-hr>Kroz nastavu, život u američkoj obitelji i druženje s vršnjacima svakodnevno koristiš engleski jezik. S vremenom se izražavaš sve spontanije i sigurnije, jer jezik usvajaš kroz iskustvo, a ne samo kroz nastavu.</span></p></div>
+    <div class="why2-g">
+      <div class="why2-b"><b><span lang-hr>Engleski kao dio svakodnevice</span></b><p><span lang-hr>Kroz nastavu, život u američkoj obitelji i druženje s vršnjacima svakodnevno koristiš engleski jezik. S vremenom se izražavaš sve spontanije i sigurnije, jer jezik usvajaš kroz iskustvo, a ne samo kroz nastavu.</span></p></div>
     <div class="why2-b"><b><span lang-hr>Samostalnost i samopouzdanje</span></b><p><span lang-hr>Nova sredina donosi nove izazove i odgovornosti. Svladavajući ih, postaješ samostalniji, sigurniji u sebe i svjesniji vlastitih mogućnosti.</span></p></div>
     <div class="why2-b"><b><span lang-hr>Nova poznanstva i trajne uspomene</span></b><p><span lang-hr>S obitelji domaćinom, školskim prijateljima i drugim učenicima dijeliš svakodnevne trenutke i stvaraš uspomene. Neka od tih poznanstava prerastaju u prijateljstva za cijeli život.</span></p></div>
+      <div class="why2-b"><b><span lang-hr>Drugačija škola</span></b><p><span lang-hr>Upoznaješ potpuno drugačiji način školovanja, u kojem se uz akademski uspjeh velika važnost pridaje sportu, glazbi, timskom radu i osobnim interesima. Biraš predmete prema onome što te zanima i iskusiš školski život u kojem ocjene nisu uvijek u središtu svega.</span></p></div>
+      <div class="why2-b"><b><span lang-hr>Kultura iznutra</span></b><p><span lang-hr>Život u američkoj obitelji pruža ti priliku da američku kulturu upoznaš iznutra. Sudjeluješ u njihovoj svakodnevici, upoznaješ njihove običaje, tradicije, navike i način razmišljanja.</span></p></div>
+      <div class="why2-b"><b><span lang-hr>Novi pogled na vlastiti život</span></b><p><span lang-hr>Kada upoznaš drugačiji način života, počinješ drugačije gledati i na vlastiti. Počinješ razmišljati o tome gdje želiš studirati, živjeti i kakvu budućnost želiš za sebe.</span></p></div>
+      <div class="why2-b"><b><span lang-hr>U pravim godinama</span></b><p><span lang-hr>U samo godinu dana stekneš iskustva i naučiš stvari za koje bi ti u poznatom okruženju možda trebalo i deset godina, i to prije donošenja velikih životnih odluka.</span></p></div>
+    </div>
   </div>
 </section>
 
