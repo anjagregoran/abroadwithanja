@@ -45,12 +45,11 @@ a{color:inherit}
 .st-more{grid-column:1/-1;border-top:1px solid var(--line);margin-top:40px;padding-top:28px;
   display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 .st-more p{font-size:15.5px;line-height:1.72;margin:0;max-width:none}
-/* The yellow marker belongs to the homepage. Here the emphasis is a rule
-   under the words in the brand red: clearly marked, but it leaves the
-   paper clean instead of laying a block of colour over it. */
-.hl{color:var(--ink);font-weight:500;background:none;
-  border-bottom:2px solid var(--red);padding-bottom:1px;
-  box-decoration-break:clone;-webkit-box-decoration-break:clone}
+/* No marker and no rule here. The words that matter change typeface
+   instead: the page's own Bodoni italic in the brand teal, so the emphasis
+   comes from the letters themselves rather than from decoration. */
+.hl{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:500;
+  font-size:1.09em;letter-spacing:.005em;color:var(--teal);background:none}
 @media(max-width:980px){.st-more{grid-template-columns:1fr;gap:16px;margin-top:34px;padding-top:26px}}
 @media(max-width:860px){.st{padding:54px 0 56px}.st .wrap{grid-template-columns:1fr;gap:34px}.st-ph{max-width:320px;margin:0 auto;width:100%}.st h1{font-size:30px}.st p{font-size:15.5px}}
 
