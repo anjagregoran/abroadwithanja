@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Working previews, not meant for search
+Disallow: /pregled-
+Disallow: /izbor-lista/
+Disallow: /izbor-host/
+Disallow: /programi-ideje.html
+
+Sitemap: https://abroadclubusa.com/sitemap.xml
