@@ -1042,7 +1042,7 @@ nav.nv{position:relative!important;top:auto!important;backdrop-filter:none!impor
       if(el){requestAnimationFrame(function(){
         /* a guide card sits in the middle of the screen; on a phone, where it is taller than the screen, its photo starts just under the menu */
         if(el.tagName==='ARTICLE'){var t=el.querySelector('.vg-txt');
-          if(el.offsetHeight<window.innerHeight*0.85){el.scrollIntoView({block:'center'});}else{var h=document.querySelector('.sb');var im=el.querySelector('.vg-img')||el;var go=function(){var off=(h?h.getBoundingClientRect().bottom:80)+18;window.scrollTo(0,im.getBoundingClientRect().top+window.scrollY-off);};go();setTimeout(go,400);}}
+          if(el.offsetHeight<window.innerHeight*0.85){el.scrollIntoView({block:'center'});}else{el.scrollIntoView();}}
         else{el.scrollIntoView();}
       });}
     });
@@ -1223,7 +1223,7 @@ html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* The top bar is fixed and 61px tall, so a jump needs to clear it or the heading hides behind it. */
 #vodici,#proizvodi,#host-questions{scroll-margin-top:84px}
-@media(max-width:760px){#vodici,#proizvodi,#host-questions{scroll-margin-top:118px}}
+@media(max-width:760px){#vodici,#proizvodi{scroll-margin-top:118px}#host-questions{scroll-margin-top:47px}}
 @media(max-width:760px){
   .shop-hd{height:58svh;min-height:360px}
   .shop-top{grid-template-columns:1fr;justify-items:center;gap:14px;padding:22px 20px}
