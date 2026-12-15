@@ -1039,7 +1039,12 @@ nav.nv{position:relative!important;top:auto!important;backdrop-filter:none!impor
   if(!reload&&location.hash){
     window.addEventListener('load',function(){
       var el=document.querySelector(location.hash);
-      if(el){requestAnimationFrame(function(){el.scrollIntoView();});}
+      if(el){requestAnimationFrame(function(){
+        /* a guide card sits in the middle of the screen; on a phone, where it is taller than the screen, its text and email box go to the top */
+        if(el.tagName==='ARTICLE'){var t=el.querySelector('.vg-txt');
+          if(el.offsetHeight<window.innerHeight*0.85){el.scrollIntoView({block:'center'});}else if(t){t.scrollIntoView();}}
+        else{el.scrollIntoView();}
+      });}
     });
   }
 })();
@@ -1344,9 +1349,9 @@ html{scroll-behavior:smooth}
     <a class="vg-cta" href="https://anja-health-exchange.kit.com/products/exchange-packing-guide?step=checkout" target="_blank" rel="noopener"><span lang-en>Buy the guide</span> <i aria-hidden="true">&#8594;</i></a>
   </div>
 </article>
-  <article class="vg vg-alt">
+  <article class="vg vg-alt" id="host-questions">
   <a class="vg-img" href="https://anja-health-exchange.kit.com/b3a5ab43fe" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../img/house.jpg" alt="" loading="lazy"><span class="vg-no">02</span></a>
-  <div class="vg-txt" id="host-questions">
+  <div class="vg-txt">
     <span class="vg-tag vg-free"><span lang-en>Free</span></span><span class="vg-lang">In English</span>
     <h3>Host family: questions &amp; convo that bring you closer</h3>
     <p><span lang-en>Essential and meaningful questions as well as the best conversation starters to help you connect with your host family, learn more about each other, and build trust, respect and loyalty.</span></p>
