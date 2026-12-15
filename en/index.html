@@ -1040,9 +1040,9 @@ nav.nv{position:relative!important;top:auto!important;backdrop-filter:none!impor
     window.addEventListener('load',function(){
       var el=document.querySelector(location.hash);
       if(el){requestAnimationFrame(function(){
-        /* a guide card sits in the middle of the screen; on a phone, where it is taller than the screen, its text and email box go to the top */
+        /* a guide card sits in the middle of the screen; on a phone, where it is taller than the screen, its photo starts just under the menu */
         if(el.tagName==='ARTICLE'){var t=el.querySelector('.vg-txt');
-          if(el.offsetHeight<window.innerHeight*0.85){el.scrollIntoView({block:'center'});}else if(t){t.scrollIntoView();}}
+          if(el.offsetHeight<window.innerHeight*0.85){el.scrollIntoView({block:'center'});}else{var h=document.querySelector('.sb');var off=(h?h.getBoundingClientRect().bottom:80)+18;window.scrollTo(0,el.getBoundingClientRect().top+window.scrollY-off);}}
         else{el.scrollIntoView();}
       });}
     });
