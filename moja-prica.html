@@ -167,6 +167,7 @@ a{color:inherit}
 .tm-c:nth-child(3){transition-delay:.24s}
 .tm-c:nth-child(4){transition-delay:.36s}
 </style>
+<link rel="stylesheet" href="css/switch.css?v=2"><link rel="stylesheet" href="css/plane-switch.css?v=3">
 </head>
 <body>
 
@@ -178,7 +179,7 @@ a{color:inherit}
   <div class="nv-r">
     <a href="./#programi">Programi</a>
   </div>
-</nav>
+<div class="lsw" role="group" aria-label="Jezik / Language"><button type="button" data-lang="hr" class="on">HR</button><span class="lsw-r" aria-hidden="true"><span class="lsw-p"><svg viewBox="0 0 24 24"><path d="M22 12c0-.9-.9-1.6-2-1.6h-5.2L9.6 2.5H7.5l2.5 7.9H5.2L3.3 8H1.8l1.1 4-1.1 4h1.5l1.9-2.4H10l-2.5 7.9h2.1l5.2-7.9H20c1.1 0 2-.7 2-1.6z"/></svg></span></span><button type="button" data-lang="en">EN</button></div></nav>
 
 <section class="st">
  <div class="wrap">
@@ -277,5 +278,7 @@ a{color:inherit}
  row.addEventListener('scroll',sync); addEventListener('resize',sync); sync();
 })();
 </script>
+<script src="js/lang.js?v=4"></script>
+<script>document.addEventListener("click",function(e){if(e.target.closest('a[href="./#programi"]'))try{sessionStorage.setItem("pgm-go","1")}catch(x){}})</script>
 </body>
 </html>

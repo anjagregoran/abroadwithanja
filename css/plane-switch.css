@@ -1,0 +1,21 @@
+/* A small plane flies between HR and EN. Shared by every page. */
+.lsw{align-items:stretch}
+.lsw .lsw-r{position:relative;width:54px;cursor:pointer;color:#FFD5B8}
+.lsw .lsw-r::before{content:"";position:absolute;left:7px;right:7px;top:50%;border-top:1px dashed rgba(255,213,184,.55)}
+.lsw .lsw-p{position:absolute;top:50%;left:4px;width:18px;height:18px;margin-top:-9px;background:#254551}
+.lsw .lsw-p svg{display:block;width:18px;height:18px;fill:currentColor;transform:scaleX(-1)}
+.is-en .lsw .lsw-p{left:calc(100% - 22px)}
+.is-en .lsw .lsw-p svg{transform:none}
+.lsw.fly .lsw-p{transition:left .9s cubic-bezier(.45,.05,.25,1)}
+.lsw.fly .lsw-p svg{animation:fly-hr .9s ease-in-out}
+.is-en .lsw.fly .lsw-p svg{animation-name:fly-en}
+@keyframes fly-en{0%,100%{transform:none}30%{transform:translateY(-3px) rotate(-14deg)}75%{transform:translateY(-2px) rotate(9deg)}}
+@keyframes fly-hr{0%,100%{transform:scaleX(-1)}30%{transform:translateY(-3px) scaleX(-1) rotate(-14deg)}75%{transform:translateY(-2px) scaleX(-1) rotate(9deg)}}
+@media(max-width:860px){.lsw .lsw-r{width:38px}.lsw .lsw-r::before{left:5px;right:5px}.lsw .lsw-p{left:3px;width:16px;height:16px;margin-top:-8px}.lsw .lsw-p svg{width:16px;height:16px}.is-en .lsw .lsw-p{left:calc(100% - 19px)}}
+@media(max-width:480px){.nv>.nv-r+.lsw .lsw-r{width:30px}.nv .lsw button{min-width:28px;padding-left:5px;padding-right:5px}}
+@media(prefers-reduced-motion:reduce){.lsw.fly .lsw-p{transition:none}.lsw.fly .lsw-p svg{animation:none}}
+/* Keep the menu clear of the switch */
+@media(min-width:861px) and (max-width:1420px){.nv .lsw{right:20px}.nv .nv-r{gap:26px;padding-left:28px}.nv .nv-l{gap:26px;padding-right:28px}.lsw .lsw-r{width:46px}}
+@media(min-width:861px) and (max-width:1160px){.nv .nv-r,.nv .nv-l{gap:16px}.nv .nv-r a,.nv .nv-l a{letter-spacing:1.2px;font-size:11px}.nv .lsw button{min-width:34px;padding:10px 7px}.lsw .lsw-r{width:36px}}
+@media(min-width:981px) and (max-width:1420px){.nv .nv-r{justify-content:flex-start!important;gap:30px!important;padding-left:24px}.nv .nv-l{justify-content:flex-end!important;gap:30px!important;padding-right:24px}}
+@media(min-width:981px) and (max-width:1160px){.nv .nv-r,.nv .nv-l{gap:18px!important;padding-left:0;padding-right:0}}

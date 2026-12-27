@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://abroadclubusa.com/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority></url>
+  <url><loc>https://abroadclubusa.com/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
   <url><loc>https://abroadclubusa.com/razmjena-ucenika-sad/</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
   <url><loc>https://abroadclubusa.com/americka-srednja-skola/</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
   <url><loc>https://abroadclubusa.com/ljetni-program-sad/</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
   <url><loc>https://abroadclubusa.com/koliko-kosta-razmjena/</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
   <url><loc>https://abroadclubusa.com/programi.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://abroadclubusa.com/moja-prica.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/moja-prica.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
   <url><loc>https://abroadclubusa.com/host.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://abroadclubusa.com/bundle.html</loc><lastmod>2026-12-04</lastmod><priority>0.5</priority></url>
   <url><loc>https://abroadclubusa.com/store.html</loc><lastmod>2026-12-04</lastmod><priority>0.5</priority></url>
@@ -16,4 +16,15 @@
   <url><loc>https://abroadclubusa.com/en/bundle.html</loc><lastmod>2026-12-04</lastmod><priority>0.4</priority></url>
   <url><loc>https://abroadclubusa.com/pravne-informacije.html</loc><lastmod>2026-12-04</lastmod><priority>0.2</priority></url>
   <url><loc>https://abroadclubusa.com/zastita-privatnosti.html</loc><lastmod>2026-12-04</lastmod><priority>0.2</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/american-family-summer.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/carolina-coast.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/high-school-semester.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/high-school-year.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/los-angeles.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/minnesota-outdoors.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/new-york.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/north-carolina.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/oklahoma-aviation.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/san-diego.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://abroadclubusa.com/programs/san-francisco.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
 </urlset>
