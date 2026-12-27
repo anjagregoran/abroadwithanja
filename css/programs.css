@@ -63,3 +63,9 @@ form{display:grid;gap:14px}label{font-size:14px;font-weight:500}input,select{dis
 .nv{position:relative}
 .nv .lsw{position:absolute;right:42px;top:50%;transform:translateY(-50%)}
 @media(max-width:860px){.nv{grid-template-columns:1fr auto auto;gap:14px}.nv-l{display:none}.nv .nv-logo{text-align:left}.nv .lsw{position:static;transform:none}.nv .lsw button{min-width:32px;padding:10px 7px;font-size:10px;letter-spacing:.8px}}
+
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:32px 24px;margin-top:88px}.gal figure{margin:0;grid-column:span 7}.gal figure:nth-child(4n+2),.gal figure:nth-child(4n+3){grid-column:span 5}
+.gal div{height:clamp(240px,31vw,400px);overflow:hidden;background:#EFE6DA}.gal figcaption{margin-top:10px;font-size:14px;color:var(--mid)}
+@media(max-width:860px){.gal{gap:20px 12px;margin-top:56px}.gal figure,.gal figure:nth-child(n){grid-column:span 6}.gal div{height:auto;aspect-ratio:4/5}.gal figcaption{font-size:13px;line-height:1.4}}
+.gal.n5 figure:nth-child(n){grid-column:span 7}.gal.n5 figure:nth-child(1){grid-column:1/-1}.gal.n5 figure:nth-child(3),.gal.n5 figure:nth-child(4){grid-column:span 5}.gal.n5 figure:nth-child(1) div{height:clamp(300px,44vw,560px)}.gal figcaption a{color:inherit;font-size:12px;opacity:.8;margin-left:4px}
+@media(max-width:860px){.gal.n5 figure:nth-child(n){grid-column:span 6}.gal.n5 figure:nth-child(1){grid-column:1/-1}.gal.n5 figure:nth-child(1) div{height:auto;aspect-ratio:3/2}}
