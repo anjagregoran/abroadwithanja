@@ -69,3 +69,6 @@ form{display:grid;gap:14px}label{font-size:14px;font-weight:500}input,select{dis
 @media(max-width:860px){.gal{gap:20px 12px;margin-top:56px}.gal figure,.gal figure:nth-child(n){grid-column:span 6}.gal div{height:auto;aspect-ratio:4/5}.gal figcaption{font-size:13px;line-height:1.4}}
 .gal.n5 figure:nth-child(n){grid-column:span 7}.gal.n5 figure:nth-child(1){grid-column:1/-1}.gal.n5 figure:nth-child(3),.gal.n5 figure:nth-child(4){grid-column:span 5}.gal.n5 figure:nth-child(1) div{height:clamp(300px,44vw,560px)}.gal figcaption a{color:inherit;font-size:12px;opacity:.8;margin-left:4px}
 @media(max-width:860px){.gal.n5 figure:nth-child(n){grid-column:span 6}.gal.n5 figure:nth-child(1){grid-column:1/-1}.gal.n5 figure:nth-child(1) div{height:auto;aspect-ratio:3/2}}
+/* Shows nearly the whole 3:2 photo instead of a tight crop */
+.hd.hd-full{height:min(66.6vw,88vh)}
+@media(max-width:860px){.hd.hd-full{height:auto;aspect-ratio:1/1}}
